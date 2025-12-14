@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="sl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Košarica - Spletna Trgovina Računalnikov</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="cart.css">
+</head>
+
+<body>
+    <!-- Header -->
+    <header>
+        <nav>
+            <a href="index.php">
+                <div class="logo">Računalniki.si</div>
+            </a>
+            <ul class="nav-links">
+                <li><a href="products.html">Izdelki</a></li>
+                <li><a href="kosarica.html">Košarica</a></li>
+                <!-- <li><a href="#kontakt">Kontakt</a></li> --> \
+                <li><a href="login.html">Prijava / Registracija</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="breadcrumb">
+        <div class="container">
+            <a href="index.php">Domov</a> / <span>Košarica</span>
+        </div>
+    </div>
+
+    <section class="cart-section">
+        <div class="container">
+            <h1>Vaša Košarica</h1>
+
+            <div class="cart-layout">
+                <!-- Cart Items -->
+                <div class="cart-items">
+                    <!-- Cart Item 1 -->
+                    <div class="cart-item">
+                        <div class="item-image">
+                            <img src="https://via.placeholder.com/150" alt="Izdelek">
+                        </div>
+                        <div class="item-details">
+                            <h3>Gaming Računalnik Pro</h3>
+                            <p class="item-specs">Intel i7, RTX 4060, 16GB RAM, 1TB SSD</p>
+                            <button class="remove-btn">🗑️ Odstrani</button>
+                        </div>
+                        <div class="item-quantity">
+                            <label>Količina:</label>
+                            <div class="quantity-controls">
+                                <button class="qty-btn">-</button>
+                                <input type="number" value="1" min="1" max="10">
+                                <button class="qty-btn">+</button>
+                            </div>
+                        </div>
+                        <div class="item-price">
+                            <p class="price">1.299,99 €</p>
+                        </div>
+                    </div>
+
+                    <!-- Cart Item 2 -->
+                    <div class="cart-item">
+                        <div class="item-image">
+                            <img src="https://via.placeholder.com/150" alt="Izdelek">
+                        </div>
+                        <div class="item-details">
+                            <h3>Prenosni Računalnik Ultra</h3>
+                            <p class="item-specs">Intel i5, 8GB RAM, 512GB SSD, 14"</p>
+                            <button class="remove-btn">🗑️ Odstrani</button>
+                        </div>
+                        <div class="item-quantity">
+                            <label>Količina:</label>
+                            <div class="quantity-controls">
+                                <button class="qty-btn">-</button>
+                                <input type="number" value="2" min="1" max="10">
+                                <button class="qty-btn">+</button>
+                            </div>
+                        </div>
+                        <div class="item-price">
+                            <p class="price">1.799,98 €</p>
+                        </div>
+                    </div>
+
+                    <!-- Cart Item 3 -->
+                    <div class="cart-item">
+                        <div class="item-image">
+                            <img src="https://via.placeholder.com/150" alt="Izdelek">
+                        </div>
+                        <div class="item-details">
+                            <h3>Gaming Miška RGB</h3>
+                            <p class="item-specs">DPI 16000, RGB osvetlitev, 8 gumbov</p>
+                            <button class="remove-btn">🗑️ Odstrani</button>
+                        </div>
+                        <div class="item-quantity">
+                            <label>Količina:</label>
+                            <div class="quantity-controls">
+                                <button class="qty-btn">-</button>
+                                <input type="number" value="1" min="1" max="10">
+                                <button class="qty-btn">+</button>
+                            </div>
+                        </div>
+                        <div class="item-price">
+                            <p class="price">49,99 €</p>
+                        </div>
+                    </div>
+
+                    <!-- Continue Shopping -->
+                    <div class="continue-shopping">
+                        <a href="products.html" class="btn-secondary">← Nadaljuj z Nakupovanjem</a>
+                    </div>
+                </div>
+
+                <!-- Order Summary -->
+                <div class="order-summary">
+                    <h2>Povzetek Naročila</h2>
+
+                    <div class="summary-row">
+                        <span>Vmesni seštevek:</span>
+                        <span>3.149,96 €</span>
+                    </div>
+
+                    <div class="summary-row">
+                        <span>Dostava:</span>
+                        <span class="free">Brezplačno</span>
+                    </div>
+
+                    <div class="summary-row">
+                        <span>DDV (22%):</span>
+                        <span>692,99 €</span>
+                    </div>
+
+                    <hr>
+
+                    <div class="summary-row total">
+                        <span>Skupaj:</span>
+                        <span>3.842,95 €</span>
+                    </div>
+
+                    <!-- Promo Code -->
+                    <div class="promo-code">
+                        <input type="text" placeholder="Vnesite kodo za popust">
+                        <button class="btn-apply">Uporabi</button>
+                    </div>
+
+                    <!-- Checkout Button -->
+                    <button class="btn-checkout">Nadaljuj na Plačilo</button>
+
+                    <!-- Payment Methods -->
+                    <div class="payment-methods">
+                        <p>Sprejemamo:</p>
+                        <div class="payment-icons">
+                            <span>💳</span>
+                            <span>🏦</span>
+                            <span>📱</span>
+                        </div>
+                    </div>
+
+                    <!-- Security Badge -->
+                    <div class="security-badge">
+                        <p>🔒 Varno plačilo z SSL šifriranjem</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Related Products -->
+    <section class="related-products">
+        <div class="container">
+            <h2>Morda vas bo zanimalo tudi</h2>
+            <div class="products-grid">
+                <div class="product-card">
+                    <div class="product-image">⌨️</div>
+                    <h3>Mehanska Tipkovnica</h3>
+                    <p class="price">89,99 €</p>
+                    <button class="btn-primary">Dodaj v Košarico</button>
+                </div>
+                <div class="product-card">
+                    <div class="product-image">🖥️</div>
+                    <h3>Monitor 27" 144Hz</h3>
+                    <p class="price">299,99 €</p>
+                    <button class="btn-primary">Dodaj v Košarico</button>
+                </div>
+                <div class="product-card">
+                    <div class="product-image">🎧</div>
+                    <h3>Gaming Slušalke</h3>
+                    <p class="price">79,99 €</p>
+                    <button class="btn-primary">Dodaj v Košarico</button>
+                </div>
+                <div class="product-card">
+                    <div class="product-image">🪑</div>
+                    <h3>Gaming Stol</h3>
+                    <p class="price">249,99 €</p>
+                    <button class="btn-primary">Dodaj v Košarico</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>O Nas</h3>
+                <p>Najboljša trgovina! :() </p>
+            </div>
+            <div class="footer-section">
+                <h3>Hitri Povezavi</h3>
+                <ul>
+                    <li><a href="#">O nas</a></li>
+                    <li><a href="#">Kontakt</a></li>
+                    <li><a href="#">Pogoji uporabe</a></li>
+                    <li><a href="#">Politika zasebnosti</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Kontakt</h3>
+                <p>Email: info@racunalniki.si</p>
+                <p>Telefon: +386 1 234 5678</p>
+                <p>Naslov: Ljubljana, Slovenija</p>
+            </div>
+            <div class="footer-section">
+                <h3>Sledite Nam</h3>
+                <div class="social-icons">
+                    <a href="#">📘</a>
+                    <a href="#">📷</a>
+                    <a href="#">🐦</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 Računalniki.si. Vse pravice pridržane.</p>
+        </div>
+    </footer>
+</body>
+
+</html>

@@ -1,0 +1,24 @@
+# Omogoči mod_rewrite
+RewriteEngine On
+
+# Nastavi privzeto datoteko na index.php namesto index.html
+DirectoryIndex index.php index.html
+
+# Preusmeri index.html na index.php
+RewriteCond %{THE_REQUEST} /index\.html [NC]
+RewriteRule ^(.*)index\.html$ /$1index.php [R=301,L,NC]
+
+# Varnost: Prepreči dostop do občutljivih datotek
+<FilesMatch "\.(env|sql|log|sh|bak)$">
+    Order allow,deny
+    Deny from all
+</FilesMatch>
+
+# UTF-8 encoding
+AddDefaultCharset UTF-8
+
+# PHP nastavitve (opcijsko)
+php_value upload_max_filesize 10M
+php_value post_max_size 10M
+php_value max_execution_time 300
+php_value memory_limit 256M

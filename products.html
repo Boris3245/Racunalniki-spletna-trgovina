@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<html lang="sl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Izdelki - Spletna Trgovina Računalnikov</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="products.css">
+</head>
+
+<body>
+    <header>
+        <nav>
+            <a href="index.php">
+                <div class="logo">Računalniki.si</div>
+            </a>
+            <ul class="nav-links">
+                <li><a href="kosarica.html">Košarica</a></li>
+                <!-- <li><a href="#kontakt">Kontakt</a></li> --> \
+                <li><a href="login.html">Prijava / Registracija</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Breadcrumb -->
+    <div class="breadcrumb">
+        <div class="container">
+            <a href="index.php">Domov</a> / <span>Izdelki</span>
+        </div>
+    </div>
+
+    <!-- Products Section -->
+    <section class="products-section">
+        <div class="container">
+            <div class="products-layout">
+                <!-- Sidebar Filters -->
+                <aside class="filters-sidebar">
+                    <h2>Filtri</h2>
+
+                    <!-- Search -->
+                    <div class="filter-group">
+                        <h3>Iskanje</h3>
+                        <input type="text" class="search-input" placeholder="Išči izdelke...">
+                    </div>
+
+                    <!-- Categories -->
+                    <div class="filter-group">
+                        <h3>Kategorije</h3>
+                        <label class="checkbox-label">
+                            <input type="checkbox"> Prenosniki <span>(24)</span>
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox"> Namizni računalniki <span>(18)</span>
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox"> Gaming računalniki <span>(32)</span>
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox"> Workstation <span>(12)</span>
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox"> Oprema <span>(45)</span>
+                        </label>
+                    </div>
+
+                    <!-- Price Range -->
+                    <div class="filter-group">
+                        <h3>Cena</h3>
+                        <div class="price-inputs">
+                            <input type="number" placeholder="Od" value="0">
+                            <span>-</span>
+                            <input type="number" placeholder="Do" value="5000">
+                        </div>
+                        <input type="range" min="0" max="5000" value="2500" class="price-slider">
+                        <div class="price-labels">
+                            <span>0 €</span>
+                            <span>5000 €</span>
+                        </div>
+                    </div>
+
+                    <!-- Brands -->
+                    <div class="filter-group">
+                        <h3>Znamka</h3>
+                        <label class="checkbox-label">
+                            <input type="checkbox"> ASUS <span>(15)</span>
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox"> Dell <span>(12)</span>
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox"> HP <span>(18)</span>
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox"> Lenovo <span>(22)</span>
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox"> Acer <span>(14)</span>
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox"> MSI <span>(10)</span>
+                        </label>
+                    </div>
+
+                    <!-- Processor -->
+                    <div class="filter-group">
+                        <h3>Procesor</h3>
+                        <label class="checkbox-label">
+                            <input type="checkbox"> Intel Core i3 <span>(8)</span>
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox"> Intel Core i5 <span>(25)</span>
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox"> Intel Core i7 <span>(30)</span>
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox"> Intel Core i9 <span>(12)</span>
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox"> AMD Ryzen <span>(18)</span>
+                        </label>
+                    </div>
+
+                    <!-- RAM -->
+                    <div class="filter-group">
+                        <h3>RAM</h3>
+                        <label class="checkbox-label">
+                            <input type="checkbox"> 4GB <span>(5)</span>
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox"> 8GB <span>(28)</span>
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox"> 16GB <span>(35)</span>
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox"> 32GB+ <span>(15)</span>
+                        </label>
+                    </div>
+
+                    <!-- Rating -->
+                    <div class="filter-group">
+                        <h3>Ocena</h3>
+                        <label class="checkbox-label">
+                            <input type="checkbox"> ★★★★★ <span>(42)</span>
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox"> ★★★★☆ & več <span>(68)</span>
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox"> ★★★☆☆ & več <span>(85)</span>
+                        </label>
+                    </div>
+
+                    <!-- Reset Filters -->
+                    <button class="btn-reset">Počisti Filtre</button>
+                </aside>
+
+                <!-- Products Area -->
+                <div class="products-area">
+                    <!-- Toolbar -->
+                    <div class="products-toolbar">
+                        <div class="results-count">
+                            <p>Prikazujem <strong>1-12</strong> od <strong>93</strong> izdelkov</p>
+                        </div>
+                        <div class="sort-options">
+                            <label>Razvrsti:</label>
+                            <select>
+                                <option>Privzeto</option>
+                                <option>Cena: Nizka do Visoka</option>
+                                <option>Cena: Visoka do Nizka</option>
+                                <option>Ime: A-Z</option>
+                                <option>Ime: Z-A</option>
+                                <option>Najbolj priljubljeno</option>
+                                <option>Najnovejše</option>
+                            </select>
+                        </div>
+                        <div class="view-toggle">
+                            <button class="view-btn active" data-view="grid">⊞</button>
+                            <button class="view-btn" data-view="list">☰</button>
+                        </div>
+                    </div>
+
+                    <!-- Products Grid -->
+                    <div class="products-grid">
+                        <!-- Product 1 -->
+                        <div class="product-card">
+                            <div class="product-badge">NOVO</div>
+                            <div class="product-image">
+                                <img src="https://via.placeholder.com/300x200" alt="Izdelek">
+                                <div class="quick-view">
+                                    <button>👁️ Hiter pregled</button>
+                                </div>
+                            </div>
+                            <div class="product-info">
+                                <h3>Gaming Računalnik Pro</h3>
+                                <div class="rating">★★★★★ <span>(127)</span></div>
+                                <p class="description">Intel i7, RTX 4060, 16GB RAM, 1TB SSD</p>
+                                <div class="product-footer">
+                                    <p class="price">1.299,99 €</p>
+                                    <button class="btn-add-cart">🛒 Dodaj</button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Product 2 -->
+                        <div class="product-card">
+                            <div class="product-badge sale">-15%</div>
+                            <div class="product-image">
+                                <img src="https://via.placeholder.com/300x200" alt="Izdelek">
+                                <div class="quick-view">
+                                    <button>👁️ Hiter pregled</button>
+                                </div>
+                            </div>
+                            <div class="product-info">
+                                <h3>Prenosni Računalnik Ultra</h3>
+                                <div class="rating">★★★★☆ <span>(89)</span></div>
+                                <p class="description">Intel i5, 8GB RAM, 512GB SSD, 14"</p>
+                                <div class="product-footer">
+                                    <p class="price">899,99 € <span class="old-price">1.059,99 €</span></p>
+                                    <button class="btn-add-cart">🛒 Dodaj</button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Product 3 -->
+                        <div class="product-card">
+                            <div class="product-image">
+                                <img src="https://via.placeholder.com/300x200" alt="Izdelek">
+                                <div class="quick-view">
+                                    <button>👁️ Hiter pregled</button>
+                                </div>
+                            </div>
+                            <div class="product-info">
+                                <h3>Pisarniški Računalnik</h3>
+                                <div class="rating">★★★★☆ <span>(56)</span></div>
+                                <p class="description">Intel i3, 8GB RAM, 256GB SSD</p>
+                                <div class="product-footer">
+                                    <p class="price">599,99 €</p>
+                                    <button class="btn-add-cart">🛒 Dodaj</button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Product 4 -->
+                        <div class="product-card">
+                            <div class="product-image">
+                                <img src="https://via.placeholder.com/300x200" alt="Izdelek">
+                                <div class="quick-view">
+                                    <button>👁️ Hiter pregled</button>
+                                </div>
+                            </div>
+                            <div class="product-info">
+                                <h3>Workstation Pro</h3>
+                                <div class="rating">★★★★★ <span>(234)</span></div>
+                                <p class="description">Intel i9, RTX 4080, 32GB RAM, 2TB SSD</p>
+                                <div class="product-footer">
+                                    <p class="price">2.499,99 €</p>
+                                    <button class="btn-add-cart">🛒 Dodaj</button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Product 5 -->
+                        <div class="product-card">
+                            <div class="product-badge">NOVO</div>
+                            <div class="product-image">
+                                <img src="https://via.placeholder.com/300x200" alt="Izdelek">
+                                <div class="quick-view">
+                                    <button>👁️ Hiter pregled</button>
+                                </div>
+                            </div>
+                            <div class="product-info">
+                                <h3>Gaming Laptop Beast</h3>
+                                <div class="rating">★★★★★ <span>(178)</span></div>
+                                <p class="description">AMD Ryzen 7, RTX 4070, 16GB, 1TB, 17"</p>
+                                <div class="product-footer">
+                                    <p class="price">1.799,99 €</p>
+                                    <button class="btn-add-cart">🛒 Dodaj</button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Product 6 -->
+                        <div class="product-card">
+                            <div class="product-image">
+                                <img src="https://via.placeholder.com/300x200" alt="Izdelek">
+                                <div class="quick-view">
+                                    <button>👁️ Hiter pregled</button>
+                                </div>
+                            </div>
+                            <div class="product-info">
+                                <h3>Business Laptop Slim</h3>
+                                <div class="rating">★★★★☆ <span>(92)</span></div>
+                                <p class="description">Intel i5, 16GB RAM, 512GB SSD, 13"</p>
+                                <div class="product-footer">
+                                    <p class="price">1.099,99 €</p>
+                                    <button class="btn-add-cart">🛒 Dodaj</button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Product 7 -->
+                        <div class="product-card">
+                            <div class="product-badge sale">-20%</div>
+                            <div class="product-image">
+                                <img src="https://via.placeholder.com/300x200" alt="Izdelek">
+                                <div class="quick-view">
+                                    <button>👁️ Hiter pregled</button>
+                                </div>
+                            </div>
+                            <div class="product-info">
+                                <h3>Mini PC Compact</h3>
+                                <div class="rating">★★★★☆ <span>(45)</span></div>
+                                <p class="description">Intel i5, 8GB RAM, 256GB SSD</p>
+                                <div class="product-footer">
+                                    <p class="price">399,99 € <span class="old-price">499,99 €</span></p>
+                                    <button class="btn-add-cart">🛒 Dodaj</button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Product 8 -->
+                        <div class="product-card">
+                            <div class="product-image">
+                                <img src="https://via.placeholder.com/300x200" alt="Izdelek">
+                                <div class="quick-view">
+                                    <button>👁️ Hiter pregled</button>
+                                </div>
+                            </div>
+                            <div class="product-info">
+                                <h3>Creator Workstation</h3>
+                                <div class="rating">★★★★★ <span>(156)</span></div>
+                                <p class="description">AMD Ryzen 9, RTX 4090, 64GB RAM</p>
+                                <div class="product-footer">
+                                    <p class="price">3.999,99 €</p>
+                                    <button class="btn-add-cart">🛒 Dodaj</button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Product 9 -->
+                        <div class="product-card">
+                            <div class="product-image">
+                                <img src="https://via.placeholder.com/300x200" alt="Izdelek">
+                                <div class="quick-view">
+                                    <button>👁️ Hiter pregled</button>
+                                </div>
+                            </div>
+                            <div class="product-info">
+                                <h3>Student Laptop Basic</h3>
+                                <div class="rating">★★★☆☆ <span>(67)</span></div>
+                                <p class="description">Intel i3, 4GB RAM, 128GB SSD, 15"</p>
+                                <div class="product-footer">
+                                    <p class="price">449,99 €</p>
+                                    <button class="btn-add-cart">🛒 Dodaj</button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Product 10 -->
+                        <div class="product-card">
+                            <div class="product-badge">NOVO</div>
+                            <div class="product-image">
+                                <img src="https://via.placeholder.com/300x200" alt="Izdelek">
+                                <div class="quick-view">
+                                    <button>👁️ Hiter pregled</button>
+                                </div>
+                            </div>
+                            <div class="product-info">
+                                <h3>All-in-One Desktop</h3>
+                                <div class="rating">★★★★☆ <span>(103)</span></div>
+                                <p class="description">Intel i7, 16GB RAM, 512GB SSD, 27"</p>
+                                <div class="product-footer">
+                                    <p class="price">1.499,99 €</p>
+                                    <button class="btn-add-cart">🛒 Dodaj</button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Product 11 -->
+                        <div class="product-card">
+                            <div class="product-image">
+                                <img src="https://via.placeholder.com/300x200" alt="Izdelek">
+                                <div class="quick-view">
+                                    <button>👁️ Hiter pregled</button>
+                                </div>
+                            </div>
+                            <div class="product-info">
+                                <h3>Home Office PC</h3>
+                                <div class="rating">★★★★☆ <span>(78)</span></div>
+                                <p class="description">Intel i5, 8GB RAM, 512GB SSD</p>
+                                <div class="product-footer">
+                                    <p class="price">699,99 €</p>
+                                    <button class="btn-add-cart">🛒 Dodaj</button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Product 12 -->
+                        <div class="product-card">
+                            <div class="product-badge sale">-10%</div>
+                            <div class="product-image">
+                                <img src="https://via.placeholder.com/300x200" alt="Izdelek">
+                                <div class="quick-view">
+                                    <button>👁️ Hiter pregled</button>
+                                </div>
+                            </div>
+                            <div class="product-info">
+                                <h3>Ultra Thin Laptop</h3>
+                                <div class="rating">★★★★★ <span>(145)</span></div>
+                                <p class="description">Intel i7, 16GB RAM, 1TB SSD, 14"</p>
+                                <div class="product-footer">
+                                    <p class="price">1.349,99 € <span class="old-price">1.499,99 €</span></p>
+                                    <button class="btn-add-cart">🛒 Dodaj</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Pagination -->
+                    <div class="pagination">
+                        <button class="page-btn" disabled>«</button>
+                        <button class="page-btn active">1</button>
+                        <button class="page-btn">2</button>
+                        <button class="page-btn">3</button>
+                        <button class="page-btn">4</button>
+                        <button class="page-btn">5</button>
+                        <button class="page-btn">»</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>O Nas</h3>
+                <p>Najboljša trgovina! :() </p>
+            </div>
+            <div class="footer-section">
+                <h3>Hitri Povezavi</h3>
+                <ul>
+                    <li><a href="#">O nas</a></li>
+                    <li><a href="#">Kontakt</a></li>
+                    <li><a href="#">Pogoji uporabe</a></li>
+                    <li><a href="#">Politika zasebnosti</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Kontakt</h3>
+                <p>Email: info@racunalniki.si</p>
+                <p>Telefon: +386 1 234 5678</p>
+                <p>Naslov: Ljubljana, Slovenija</p>
+            </div>
+            <div class="footer-section">
+                <h3>Sledite Nam</h3>
+                <div class="social-icons">
+                    <a href="#">📘</a>
+                    <a href="#">📷</a>
+                    <a href="#">🐦</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 Računalniki.si. Vse pravice pridržane.</p>
+        </div>
+    </footer>
+</body>
+
+</html>

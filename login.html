@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="sl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prijava / Registracija - Spletna Trgovina Računalnikov</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="login.css">
+</head>
+
+<body>
+    <!-- Header -->
+    <header>
+        <nav>
+            <a href="index.php">
+                <div class="logo">Računalniki.si</div>
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.php">Domov</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Auth Section -->
+    <section class="auth-section">
+        <div class="auth-container">
+            <!-- Login Form -->
+            <div class="auth-box" id="login-box">
+                <div class="auth-header">
+                    <h2>Prijava</h2>
+                    <p>Dobrodošli nazaj! Prijavite se v svoj račun.</p>
+                </div>
+
+                <form class="auth-form">
+                    <div class="form-group">
+                        <label for="login-email">E-pošta</label>
+                        <input type="email" id="login-email" placeholder="vase.ime@email.si" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="login-password">Geslo</label>
+                        <input type="password" id="login-password" placeholder="Vnesite geslo" required>
+                    </div>
+
+                    <div class="form-options">
+                        <label class="remember-me">
+                            <input type="checkbox">
+                            <span>Zapomni si me</span>
+                        </label>
+                        <a href="#" class="forgot-password">Pozabljeno geslo?</a>
+                    </div>
+
+                    <button type="submit" class="btn-submit">Prijavi se</button>
+
+                    <div class="divider">
+                        <span>ALI</span>
+                    </div>
+
+                    <div class="social-login">
+                        <button type="button" class="btn-social google">
+                            <span>🔵</span> Prijava z Google
+                        </button>
+                        <button type="button" class="btn-social facebook">
+                            <span>📘</span> Prijava z Facebook
+                        </button>
+                    </div>
+
+                    <div class="auth-switch">
+                        <p>Nimate računa? <a href="#" id="show-register">Registrirajte se</a></p>
+                    </div>
+                </form>
+            </div>
+
+            <!-- Register Form -->
+            <div class="auth-box" id="register-box" style="display: none;">
+                <div class="auth-header">
+                    <h2>Registracija</h2>
+                    <p>Ustvarite nov račun in začnite nakupovati!</p>
+                </div>
+
+                <form class="auth-form">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="register-firstname">Ime</label>
+                            <input type="text" id="register-firstname" placeholder="Janez" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="register-lastname">Priimek</label>
+                            <input type="text" id="register-lastname" placeholder="Jannez" required>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="register-email">E-pošta</label>
+                        <input type="email" id="register-email" placeholder="vase.ime@email.si" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="register-phone">Telefon</label>
+                        <input type="tel" id="register-phone" placeholder="+386 40 123 456">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="register-password">Geslo</label>
+                        <input type="password" id="register-password" placeholder="Najmanj 8 znakov" required>
+                        <div class="password-strength">
+                            <div class="strength-bar"></div>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="register-confirm">Ponovite geslo</label>
+                        <input type="password" id="register-confirm" placeholder="Ponovite geslo" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label class="checkbox-label">
+                            <input type="checkbox" required>
+                            <span>Strinjam se s <a href="#">pogoji uporabe</a> in <a href="#">politiko
+                                    zasebnosti</a></span>
+                        </label>
+                    </div>
+
+                    <div class="form-group">
+                        <label class="checkbox-label">
+                            <input type="checkbox">
+                            <span>Želim prejemati novice in posebne ponudbe</span>
+                        </label>
+                    </div>
+
+                    <button type="submit" class="btn-submit">Ustvari račun</button>
+
+                    <div class="divider">
+                        <span>ALI</span>
+                    </div>
+
+                    <div class="social-login">
+                        <button type="button" class="btn-social google">
+                            <span>🔵</span> Registracija z Google
+                        </button>
+                        <button type="button" class="btn-social facebook">
+                            <span>📘</span> Registracija z Facebook
+                        </button>
+                    </div>
+
+                    <div class="auth-switch">
+                        <p>Že imate račun? <a href="#" id="show-login">Prijavite se</a></p>
+                    </div>
+                </form>
+            </div>
+
+            <!-- Benefits Sidebar -->
+            <div class="benefits-sidebar">
+                <h3>Prednosti registracije</h3>
+                <div class="benefit-item">
+                    <div class="benefit-icon">🚀</div>
+                    <div class="benefit-text">
+                        <h4>Hitrejše nakupovanje</h4>
+                        <p>Shranjeni podatki za hitrejši checkout</p>
+                    </div>
+                </div>
+                <div class="benefit-item">
+                    <div class="benefit-icon">📦</div>
+                    <div class="benefit-text">
+                        <h4>Sledenje naročilom</h4>
+                        <p>Spremljajte status vaših naročil</p>
+                    </div>
+                </div>
+                <div class="benefit-item">
+                    <div class="benefit-icon">💝</div>
+                    <div class="benefit-text">
+                        <h4>Ekskluzivne ponudbe</h4>
+                        <p>Posebni popusti samo za člane</p>
+                    </div>
+                </div>
+                <div class="benefit-item">
+                    <div class="benefit-icon">⭐</div>
+                    <div class="benefit-text">
+                        <h4>Seznam želja</h4>
+                        <p>Shranite priljubljene izdelke</p>
+                    </div>
+                </div>
+                <div class="benefit-item">
+                    <div class="benefit-icon">🔒</div>
+                    <div class="benefit-text">
+                        <h4>Varni podatki</h4>
+                        <p>SSL šifriranje in varnost podatkov</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script>
+        document.getElementById("show-register").addEventListener("click", function(e) {
+            const a = document.getElementById("login-box");
+            const b = document.getElementById("register-box")
+            a.style.display = "none";
+            b.style.display = "block";
+        });
+        document.getElementById("show-login").addEventListener("click", function (e) {
+                const a = document.getElementById("login-box");
+                const b = document.getElementById("register-box")
+                a.style.display = "block";
+            b.style.display = "none";
+            });
+    </script>
+</body>
+
+</html>
